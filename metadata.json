@@ -1,0 +1,6 @@
+{
+  "name": "RelayStation",
+  "description": "Modular workflow station with cloud connector adapters and JSON patch deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
